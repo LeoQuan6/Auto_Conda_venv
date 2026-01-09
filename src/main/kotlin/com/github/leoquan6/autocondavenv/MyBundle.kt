@@ -1,4 +1,4 @@
-package org.jetbrains.plugins.template
+package com.github.leoquan6.autocondavenv
 
 import com.intellij.DynamicBundle
 import org.jetbrains.annotations.NonNls
